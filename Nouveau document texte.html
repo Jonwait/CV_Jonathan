@@ -1,0 +1,281 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Croce - CV</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+        :root {
+            --bg-color: #0d1117;
+            --text-color: #c9d1d9;
+            --highlight-color: #58a6ff;
+            --prompt-color: #3fb950;
+            --terminal-border: #30363d;
+            --terminal-shadow: rgba(0, 0, 0, 0.5);
+        }
+
+        body {
+            font-family: 'Fira Code', monospace;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-y: auto;
+        }
+
+        .terminal {
+            width: 90%;
+            max-width: 1000px;
+            background-color: #161b22;
+            border: 1px solid var(--terminal-border);
+            border-radius: 8px;
+            box-shadow: 0 4px 20px var(--terminal-shadow);
+            padding: 20px;
+            animation: terminal-glow 1.5s infinite alternate;
+        }
+
+        @keyframes terminal-glow {
+            from { box-shadow: 0 0 10px rgba(88, 166, 255, 0.2); }
+            to { box-shadow: 0 0 20px rgba(88, 166, 255, 0.4); }
+        }
+
+        h1, h2 {
+            color: var(--highlight-color);
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .prompt::before {
+            content: '$ ';
+            color: var(--prompt-color);
+        }
+
+        .output {
+            white-space: pre-wrap;
+            line-height: 1.6;
+        }
+
+        .section-title {
+            color: var(--prompt-color);
+            margin-top: 30px;
+            font-size: 1.2em;
+        }
+
+        .section-title::before {
+            content: 'user@console:~/cv > ';
+            color: var(--text-color);
+        }
+
+        .command {
+            color: var(--highlight-color);
+        }
+
+        .job-title {
+            color: var(--highlight-color);
+            font-weight: 700;
+        }
+
+        .job-company {
+            color: var(--text-color);
+            font-style: italic;
+        }
+
+        ul {
+            list-style-type: '⚡️ ';
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .contact-info div {
+            margin-right: 20px;
+        }
+
+        /* Typewriter effect for header */
+        .typewriter-text {
+            overflow: hidden; /* Ensures the content is not revealed until the animation */
+            white-space: nowrap; /* Keeps the content on a single line */
+            animation: typing 2.5s steps(40, end), blink-caret .75s step-end infinite;
+            border-right: .15em solid orange; /* The typewriter cursor */
+            font-size: 2em;
+            width: fit-content;
+        }
+
+        /* The typing animation */
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        /* The typewriter cursor effect */
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: orange; }
+        }
+
+        @media (max-width: 768px) {
+            .terminal {
+                width: 95%;
+                padding: 10px;
+            }
+            .contact-info {
+                flex-direction: column;
+            }
+            .contact-info div {
+                margin-bottom: 5px;
+            }
+            .typewriter-text {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="terminal">
+    <div class="typewriter-text">
+        Bienvenue sur le CV de Jonathan Croce
+    </div>
+
+    <div class="contact-info">
+        <div>Email: <a href="mailto:jonathan.croce@gmail.com" style="color: var(--text-color); text-decoration: none;">jonathan.croce@gmail.com</a></div>
+        <div>Téléphone: (+33) 0615376757</div>
+    </div>
+
+    <div class="section-title">
+        <span class="command">cat experiences.log</span>
+    </div>
+    <div class="output">
+        <h2 class="job-title">SOLUTION ARCHITECT</h2>
+        <p class="job-company">DAMOVO | 2021-2025</p>
+        <ul>
+            <li>Pilotage des engagements clients pour découvrir les exigences techniques et commerciales, et concevoir des solutions sur mesure.</li>
+            <li>Traduction de fonctionnalités techniques complexes en valeur commerciale tangible.</li>
+            <li>Expertise en Microsoft et AudioCodes pour soutenir la prise de décision stratégique.</li>
+            <li>Conception de solutions complètes, garantissant un déploiement efficace, une stratégie commerciale alignée et une tarification compétitive.</li>
+            <li>Intégration des meilleures pratiques de sécurité, notamment la protection des données et la gestion des identités dans les environnements cloud (Microsoft 365).</li>
+            <li>Collaboration avec les équipes de sécurité pour garantir la configuration sécurisée des SBC et des déploiements Microsoft Teams.</li>
+        </ul>
+
+        <h2 class="job-title">CUSTOMER & TECHNOLOGY MANAGER</h2>
+        <p class="job-company">TELKEA, COURT OF JUSTICE OF THE EUROPEAN UNION | 2019-2021</p>
+        <ul>
+            <li>Conduite de projets de conseil IT majeurs, concevant et implémentant une infrastructure sécurisée et évolutive pour plus de 3 500 utilisateurs.</li>
+            <li>Gestion et optimisation des environnements Windows Server, incluant Active Directory, DNS/DHCP, GPO, et les plateformes virtualisées (VMware, Hyper-V).</li>
+            <li>Direction de la migration vers Shortest Path Bridging (SPB), améliorant les performances du réseau et la redondance.</li>
+            <li>Intégration de principes de cybersécurité dès la conception, en conformité avec le RGPD et la norme ISO 27001.</li>
+            <li>Conception et déploiement d'une solution de géolocalisation intérieure (LBS) pour aider à la navigation.</li>
+        </ul>
+
+        <h2 class="job-title">TEAM LEADER & IT PROJECT MANAGER</h2>
+        <p class="job-company">TREETOP PSF, ARIANE SOFT | 2017-2019</p>
+        <ul>
+            <li>Orchestration de l'intégration IT post-acquisition et gestion des services informatiques.</li>
+            <li>Pilotage et coordination d'une équipe pluridisciplinaire d'environ 30 professionnels.</li>
+            <li>Pionnier des activités commerciales, identifiant de nouvelles opportunités et négociant des accords.</li>
+        </ul>
+
+        <h2 class="job-title">IT ENGINEER</h2>
+        <p class="job-company">TELKEA, COURT OF JUSTICE OF THE EUROPEAN UNION | 2013-2017</p>
+        <ul>
+            <li>Responsable du Network Operation Center (NOC) avec plus de 15 000 connexions réseau.</li>
+            <li>Déploiement de l'authentification 802.1X pour renforcer la sécurité de l'accès réseau.</li>
+            <li>Gestion de projets d'extension de réseau à grande échelle.</li>
+        </ul>
+
+        <h2 class="job-title">IP INFRASTRUCTURE & NETWORK MANAGER</h2>
+        <p class="job-company">TELEPHONIE SA/NETLINE SA | 2011-2013</p>
+        <ul>
+            <li>Direction d'une équipe de support (L1, L2, L3) et point de contact technique principal pour les clients.</li>
+            <li>Gestion des opérations de datacenter et des serveurs Linux et Windows.</li>
+            <li>Administration de firewalls et gestion de services ISP.</li>
+        </ul>
+
+        <h2 class="job-title">IT MANAGER</h2>
+        <p class="job-company">GOERES | 2010-2011</p>
+        <ul>
+            <li>Supervision de l'infrastructure IT complète pour une entreprise de 200 utilisateurs.</li>
+            <li>Direction de projets de gestion, incluant l'optimisation et la virtualisation.</li>
+            <li>Administration de bases de données et mise à niveau de systèmes.</li>
+            <li>Formation et coaching du personnel interne.</li>
+        </ul>
+    </div>
+
+    <div class="section-title">
+        <span class="command">grep skills /cv/jonathan.profile</span>
+    </div>
+    <div class="output">
+        <h2 class="job-title">Compétences numériques</h2>
+        <p><strong>Administration Système & Virtualisation:</strong></p>
+        <ul>
+            <li><strong>Virtualisation:</strong> VMware, Citrix</li>
+            <li><strong>Systèmes d'exploitation:</strong> Windows Server (Active Directory, GPO, services réseau), Windows Client</li>
+        </ul>
+
+        <p><strong>Réseau & Sécurité:</strong></p>
+        <ul>
+            <li><strong>Sécurité:</strong> Administration de firewalls (Palo Alto), configuration de solutions d'accès sécurisé.</li>
+            <li><strong>Réseau:</strong> Configuration de switches et de routeurs (Juniper, Extreme Networks), gestion de protocoles de routage.</li>
+            <li><strong>Contrôle d'accès:</strong> Implémentation et gestion de solutions NAC avec ClearPass Aruba.</li>
+        </ul>
+
+        <p><strong>Téléphonie & Collaboration:</strong></p>
+        <ul>
+            <li><strong>VoIP:</strong> Expertise en systèmes de téléphonie IP (Mitel, Cisco CUCM).</li>
+        </ul>
+
+        <p><strong>Outils:</strong></p>
+        <ul>
+            <li><strong>Suite Office:</strong> Maîtrise avancée.</li>
+            <li><strong>Gestion de projet IT:</strong> Support et gestion du changement.</li>
+            <li><strong>Support & Formation:</strong> Mentorat et coaching d'équipes techniques et d'utilisateurs finaux.</li>
+        </ul>
+
+        <h2 class="job-title">Compétences linguistiques</h2>
+        <ul>
+            <li><strong>Français:</strong> Langue maternelle</li>
+            <li><strong>Anglais:</strong> C1 (Utilisateur expérimenté)</li>
+            <li><strong>Italien:</strong> B1 (Utilisateur indépendant)</li>
+        </ul>
+    </div>
+
+    <div class="section-title">
+        <span class="command">ls -l /cv/certifications</span>
+    </div>
+    <div class="output">
+        <h2 class="job-title">Éducation et Formations</h2>
+        <ul>
+            <li>CWNP CERTIFIED WIRELESS NETWORK PROFESSIONNAL (Alcatel-Lucent)</li>
+            <li>OMNISWITCH CORE SWITCHING CONFIGURATION AND MANAGEMENT (Alcatel-Lucent)</li>
+            <li>OMNISWITCH ACCESS SWITCHING-CONFIGURATION AND MANAGEMENT (Alcatel-Lucent)</li>
+            <li>TECHNOLOGIE RADIO FRÉQUENCE (Aruba Networks)</li>
+            <li>WIRELESS ADVANCED TRAINING (Aruba Networks)</li>
+            <li>WIRELESS SECURITY (Alcatel-Lucent)</li>
+            <li>CCNA CERTIFICATION (Cisco)</li>
+            <li>EXTREME SALES SPECIALIST (ESS) (Extreme Networks)</li>
+            <li>EXTREMECLOUD IQ (Extreme Networks)</li>
+            <li>GESTION DE RESSOURCES INFORMATIQUE (AFPA)</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
+```
